@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  ml-training:
+    build:
+      context: .
+      dockerfile: Dockerfile.cpu
+    container_name: fish-classifier-training-cpu
+    
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+    
+    environment:
+      - PYTHONUNBUFFERED=1
+    
+    stdin_open: true
+    tty: true
+

@@ -1,0 +1,63 @@
+╔═══════════════════════════════════════════════════════════════════════╗
+║               DATASET FORMAT - QUICK ANSWER                          ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+🤔 QUESTION: What format should I download?
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ ANSWER: IT DOESN'T MATTER!
+
+   Our pipeline only needs:
+   • Images (.jpg, .png, .jpeg)
+   • Organized by species in folders
+   
+   All formats have images - just download any format!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📦 FOR SPECIFIC DATASETS:
+
+   Roboflow Fish Dataset:
+   ──────────────────────
+   • Choose: YOLO or COCO (both are fine)
+   • Just pick one - doesn't matter which
+
+   KU-BD-Fish:
+   ───────────
+   • Choose: Raw Images (not segmented)
+
+   OzFish:
+   ───────
+   • Follow their instructions - any format works
+
+   Other Datasets:
+   ──────────────
+   • Classification format preferred
+   • But any format is okay - you'll reorganize anyway!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 WHAT TO REMEMBER:
+
+   ✅ Images organized by species = All you need
+   ❌ Annotation files = We ignore these
+   ❌ Bounding boxes = We don't use these
+   ✅ Classification = What we're doing
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 For more details:
+
+   See: DATASET_FORMAT_GUIDE.md
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 PRO TIP:
+
+   Download ANY format, extract it, find the images, organize 
+   them by species. That's it!
+
+   We handle the rest automatically! 🎉
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

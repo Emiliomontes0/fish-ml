@@ -1,0 +1,83 @@
+╔═══════════════════════════════════════════════════════════════════════╗
+║                    YOU'RE ALMOST THERE! 🎉                            ║
+║                  Next Steps for Your Dataset                          ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+✅ WHAT YOU'VE DONE:
+   - Downloaded fish dataset
+   - Extracted it to a folder
+   - Found train/, valid/, test/ folders with images
+
+🔄 WHAT TO DO NOW:
+   Your dataset has images in train/valid/test folders, but we need
+   them organized BY SPECIES (bass/, trout/, salmon/, etc.)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 EASIEST SOLUTION:
+
+1. Navigate to the ml-training folder:
+   cd /Users/emiliomontes/Desktop/projects/SpringBoot/ml-training
+
+2. Run the organizer script:
+   python organize_roboflow.py [PATH_TO_YOUR_EXTRACTED_FOLDER]
+
+   Replace [PATH_TO_YOUR_EXTRACTED_FOLDER] with the actual path
+   
+   Examples:
+   • If in Downloads: python organize_roboflow.py ~/Downloads/fish-1
+   • If in current dir: python organize_roboflow.py .
+   • Or full path: python organize_roboflow.py /Users/emiliomontes/Downloads/fish-dataset
+
+3. The script will:
+   ✅ Read the annotation JSON files
+   ✅ Figure out which species each image belongs to
+   ✅ Copy all images into species folders
+   ✅ Show you a summary
+
+4. Then continue:
+   python prepare_data.py
+   python train.py
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❓ WHERE IS YOUR EXTRACTED DATASET?
+
+   The path might be:
+   • ~/Downloads/[name-of-downloaded-folder]
+   • ./[name-of-extracted-folder]
+   • Or check your downloads folder
+
+   To find it, you can run:
+   ls ~/Downloads/
+   
+   Look for the folder you just extracted!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 NEED MORE HELP?
+
+   See: ORGANIZE_YOUR_DATASET.md
+
+   Or tell me the path to your extracted folder and I'll give you
+   the exact command to run!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 QUICK SUMMARY:
+
+   Current structure:
+   your_dataset/
+   ├── train/images/
+   ├── valid/images/
+   └── test/images/
+
+   Need this:
+   ml-training/data/raw/
+   ├── species1/images/
+   ├── species2/images/
+   └── species3/images/
+
+   Solution: Run organize_roboflow.py! 🚀
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
