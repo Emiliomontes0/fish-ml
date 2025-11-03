@@ -59,9 +59,7 @@ models/*.h5
 models/*.hdf5
 
 # Data files (large datasets)
-data/
 *.csv
-*.json
 *.parquet
 *.feather
 
