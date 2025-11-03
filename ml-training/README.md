@@ -18,8 +18,8 @@ ml-training/
 │   │   └── test/
 │   └── README.md
 ├── models/                     # Trained models (auto-generated)
-│   ├── best_model.h5
-│   ├── final_model.h5
+│   ├── best_model.pth
+│   ├── final_model.pth
 │   ├── model_info.json
 │   ├── training_history.png
 │   └── confusion_matrix.png
@@ -28,9 +28,7 @@ ml-training/
 ├── test_model.py              # Test trained model
 ├── download_sample_data.sh    # Data organization helper
 ├── requirements.txt           # Python dependencies
-├── README.md                  # This file
-├── TRAINING_GUIDE.md          # Detailed training instructions
-└── DATA_COLLECTION.md         # Data collection guidelines
+└── README.md                  # This file
 ```
 
 ## 🚀 Quick Start
@@ -121,7 +119,7 @@ python test_model.py
 ## 📋 Requirements
 
 - Python 3.8+
-- TensorFlow 2.15+
+- PyTorch 2.0+ (with CUDA support for GPU training)
 - At least 4GB RAM
 - Recommended: GPU for faster training
 
@@ -129,8 +127,8 @@ python test_model.py
 
 After training, you'll have:
 
-- `best_model.h5` - Best performing model
-- `final_model.h5` - Final trained model
+- `best_model.pth` - Best performing model
+- `final_model.pth` - Final trained model
 - `model_info.json` - Class mappings and metadata
 - `training_history.png` - Training curves
 - `confusion_matrix.png` - Classification results
@@ -151,8 +149,6 @@ classifier = FishSpeciesClassifier(
 
 ## 📚 Documentation
 
-- **TRAINING_GUIDE.md** - Step-by-step training walkthrough
-- **DATA_COLLECTION.md** - Guidelines for collecting fish images
 - **data/README.md** - Dataset organization details
 
 ## 🎯 Expected Performance
@@ -183,7 +179,7 @@ After training:
 
 1. Copy model files to Spring Boot resources:
    ```bash
-   cp models/best_model.h5 ../src/main/resources/models/
+   cp models/best_model.pth ../src/main/resources/models/
    cp models/model_info.json ../src/main/resources/models/
    ```
 
@@ -211,7 +207,7 @@ After training:
 - Fishial.AI - Open source fish identification
 - Large Scale Fish Dataset
 - iNaturalist - Community observations
-- TensorFlow Transfer Learning Guide
+- PyTorch Transfer Learning Guide
 
 ## 📄 License
 

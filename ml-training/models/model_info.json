@@ -1,23 +1,17 @@
 {
   "classes": [
-    "acanthuridae_-surgeonfishes-",
-    "carangidae_-jacks-",
     "grouper",
     "jack",
-    "lutjanidae_-snappers-",
     "parrot",
-    "scaridae_-parrotfishes-",
-    "scombridae_-tunas-",
-    "serranidae_-groupers-",
     "shark",
-    "shark_-selachimorpha-",
     "snapper",
     "surgeon",
     "tuna"
   ],
-  "num_classes": 14,
+  "num_classes": 7,
   "img_size": [
     224,
     224
-  ]
+  ],
+  "framework": "pytorch"
 }

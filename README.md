@@ -24,31 +24,9 @@ This application allows users to upload images of fish and get species identific
 - Java 17 or higher
 - Maven 3.6+
 - Python 3.8+
-- TensorFlow 2.15+
+- PyTorch 2.0+ (with CUDA support for GPU training)
 
-### Quick Start Options
-
-### 🐳 Docker Training (Recommended for Desktops)
-
-For better performance on your desktop with Docker:
-
-**Linux/Mac:**
-```bash
-cd ml-training
-./docker-train.sh
-```
-
-**Windows:**
-```cmd
-cd ml-training
-docker-train.bat
-```
-
-See [ml-training/DOCKER_SETUP.md](ml-training/DOCKER_SETUP.md) for detailed Docker instructions.
-
-### 💻 Local Training
-
-## Quick Start - Training the Model (Local)
+## Quick Start - Training the Model
 
 **Step 1: Set up Python environment**
 ```bash
@@ -89,7 +67,7 @@ Training takes 10-60 minutes depending on dataset size.
 python test_model.py path/to/test/image.jpg
 ```
 
-📖 **Full training guide:** See [ml-training/TRAINING_GUIDE.md](ml-training/TRAINING_GUIDE.md)
+📖 **Full training guide:** See [ml-training/README.md](ml-training/README.md)
 
 ## Dataset
 
@@ -103,8 +81,7 @@ Use fish images organized by species in `ml-training/data/raw/[species_name]/`. 
 - **[KU-BD-Fish](https://data.mendeley.com/datasets/n9m5bywxwc)** - High quality, 940 images
 - **[Fish Labeled Dataset](https://images.cv/dataset/ fish-image-classification-dataset)** - 23,200 images
 
-📖 **See [Dataset Quick Start](DATASET_QUICK_START.md) for download instructions**  
-📋 **Format Guide:** See [DATASET_FORMAT_GUIDE.md](DATASET_FORMAT_GUIDE.md) - Any format works, we just need images organized by species!
+**Note:** Any format works! We just need images organized by species in folders.
 
 ## Model Training
 
@@ -119,15 +96,8 @@ The training script uses transfer learning with pre-trained ResNet50 for efficie
 
 ## Documentation
 
-- **[Getting Started](GETTING_STARTED.md)** - Beginner-friendly tutorial ⭐ START HERE
-- **[Organize Your Dataset](ORGANIZE_YOUR_DATASET.md)** - 🆕 How to organize downloaded datasets
-- **[Dataset Quick Start](DATASET_QUICK_START.md)** - How to download datasets
-- **[Dataset Format Guide](DATASET_FORMAT_GUIDE.md)** - Which format to choose
-- **[ML Training Guide](ml-training/TRAINING_GUIDE.md)** - Step-by-step training instructions
-- **[Dataset Sources](ml-training/DATASET_SOURCES.md)** - All available fish datasets
-- **[Data Collection Guide](ml-training/DATA_COLLECTION.md)** - Guidelines for collecting fish images
-- **[ML Training README](ml-training/README.md)** - Training pipeline overview
-- **[Project Summary](PROJECT_SUMMARY.md)** - Technical details and architecture
+- **[ML Training README](ml-training/README.md)** - Complete training pipeline guide ⭐ START HERE
+- **[Root README](README.md)** - This file - Project overview
 
 ## Project Status
 

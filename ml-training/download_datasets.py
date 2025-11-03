@@ -227,9 +227,10 @@ def show_usage():
     print("  python download_datasets.py kaggle")
     print("  python download_datasets.py organize ./downloaded_dataset")
     print("  python download_datasets.py extract dataset.zip")
-    print("\n📝 Full Guide:")
+    print("\n📝 Note:")
     print("-" * 70)
-    print("  See: DATASET_SOURCES.md for detailed instructions")
+    print("  This script shows recommended datasets and provides helpers.")
+    print("  You need to download datasets manually from the provided URLs.")
     print("\n" + "=" * 70)
 
 if __name__ == "__main__":
